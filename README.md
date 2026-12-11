@@ -46,7 +46,7 @@ Program for flipflops and verify its truth table in quartus using Verilog progra
 Developed by: Mithun Sai P
 
 RegisterNumber: 212225100026
-```
+```verilog
 module exp4_jk(q, qb, j, k, clock, reset);
     input j, k, clock, reset;
     output reg q, qb;
